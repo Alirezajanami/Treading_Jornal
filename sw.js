@@ -1,5 +1,5 @@
-// پنل معاملاتی V2.0 — فقط فایل‌های برنامه کش می‌شوند؛ داده‌های معاملات اینجا ذخیره نمی‌شوند.
-const PREFIX = 'journal-', CACHE = PREFIX + 'v2.0';
+// پنل معاملاتی V2.1 — فقط فایل‌های برنامه کش می‌شوند؛ داده‌های معاملات اینجا ذخیره نمی‌شوند.
+const PREFIX = 'journal-', CACHE = PREFIX + 'v2.1';
 const FILES = ['./', './index.html', './manifest.json', './icon-192.png', './icon-512.png', './icon-maskable-512.png'];
 
 self.addEventListener('install', e => {
